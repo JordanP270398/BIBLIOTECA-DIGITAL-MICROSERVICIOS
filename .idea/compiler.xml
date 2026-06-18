@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="svc-catalogo" />
+        <module name="svc-miembros" />
+        <module name="svc-prestamos" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="svc-users" target="21" />
+      <module name="svc-users (1)" target="21" />
+      <module name="svc-users (2)" target="21" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="svc-catalogo" options="-parameters" />
+      <module name="svc-miembros" options="-parameters" />
+      <module name="svc-prestamos" options="-parameters" />
+      <module name="svc-users" options="-parameters" />
+      <module name="svc-users (1)" options="-parameters" />
+      <module name="svc-users (2)" options="-parameters" />
+    </option>
+  </component>
+</project>
